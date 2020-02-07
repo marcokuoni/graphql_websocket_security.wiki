@@ -1,6 +1,6 @@
 Here you will find all my [documentation](https://github.com/lemonbrain-mk/graphql_websocket_security/wiki/1.-Documentation).
 
-Some ideas for a refactoring https://www.youtube.com/watch?v=x5gLL8-M9Fo
+some explanation for this https://www.youtube.com/watch?v=x5gLL8-M9Fo
 
 Discussions are on [Concrete](https://www.concrete5.org/community/forums/customizing_c5/next-step-for-concrete5-react-graphql-php-sql/#958772) and on [Public Slack](https://slack.concrete5.org). Please write your thoughts and experiences.
 
